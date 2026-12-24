@@ -4,7 +4,7 @@ https://sfi0zy.github.io
 
 ## Description
 
-This blog is a part of a larger project aimed at resolving the theory crisis in psychology and psychiatry by replacing the current paradigm with a new species-agnostic approach rooted in physics and logic.
+This blog is a part of my experimental project aimed at resolving the theory crisis in psychology and psychiatry by replacing the current paradigm with a new species-agnostic approach rooted in physics and logic.
 
 It features:
 
